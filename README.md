@@ -54,8 +54,11 @@ Last run: typecheck, lint, 11/11 tests, invariants and all builds passed.
 - If the queue is unavailable, submission returns a retryable 503 (never `QUEUED`); the booking record stays un-enqueued and a retry with the same key re-sends it. Such records count toward the per-user seat limit until cleaned.
 
 ## Cost
-
-Cosmos DB free tier, Service Bus Basic (pay per operation), $5 budget alert. Nothing else is deployed.
+## Demo login
+  CREDENTIALS: Alice: pass1
+               Bob: pass2
+               Admin: pass0
+Cosmos DB free tier, Service Bus Basic (pay per operation), $5 budget alert.
 
 ## Cleanup
 
