@@ -17,9 +17,7 @@
 | APIM, Static Web Apps, Functions deployment, App Insights, CI/CD | **Not deployed / not built**                                                                                                                                                                                                                                                                                      |
 | k6 load test                                                     | Not run                                                                                                                                                                                                                                                                                                           |
 
-> Without `SERVICEBUS_NAMESPACE` the API uses an in-memory queue and the dev-only processor
-> (`/api/dev/process-booking`, returns 403 outside local development). Booking endpoints return 403
-> outside local development because there is no real authentication yet.
+
 
 ## Run locally
 
@@ -62,4 +60,4 @@ Cosmos DB free tier, Service Bus Basic (pay per operation), $5 budget alert. Not
 ## Cleanup
 
 `terraform destroy -var-file=dev.tfvars` in `infra/envs/dev` removes only this project's
-resources. Do not touch other lab resource groups.
+resources.
